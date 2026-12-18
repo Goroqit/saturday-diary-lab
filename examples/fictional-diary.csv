@@ -1,0 +1,7 @@
+booking_id,time,service,deposit_status
+DEMO-01,09:00,Haircut,recorded
+DEMO-02,09:30,Beard trim,not recorded
+DEMO-03,10:00,Haircut,recorded
+DEMO-04,10:30,Haircut and beard,pending verification
+DEMO-05,11:00,Haircut,recorded
+DEMO-06,11:30,Haircut,not recorded
