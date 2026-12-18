@@ -1,0 +1,19 @@
+Saturday Diary Restore Lab | fictional data
+Python 3.12.16
+BACKUP OK | 6 bookings | 0.000671s
+SHA-256: 78ea47df14e353f08b24d17d815a25b03b289b76f6d0b8b4f9cef8cce9ed139a
+SIMULATED OUTAGE: original working diary moved out of the way
+RESTORE OK | 6 bookings | 0.000361s
+SHA-256: 78ea47df14e353f08b24d17d815a25b03b289b76f6d0b8b4f9cef8cce9ed139a
+INDEPENDENT CHECK: original and restored CSVs match byte for byte
+test_damaged_backup_refused_without_output (test_diary.DiaryCLI.test_damaged_backup_refused_without_output) ... ok
+test_existing_destination_is_not_overwritten (test_diary.DiaryCLI.test_existing_destination_is_not_overwritten) ... ok
+test_incorrect_booking_count_refused_without_output (test_diary.DiaryCLI.test_incorrect_booking_count_refused_without_output) ... ok
+test_invalid_manifest_refused_without_output (test_diary.DiaryCLI.test_invalid_manifest_refused_without_output) ... ok
+test_restore_matches_original_with_source_unavailable (test_diary.DiaryCLI.test_restore_matches_original_with_source_unavailable) ... ok
+test_reusing_backup_folder_preserves_existing_snapshot (test_diary.DiaryCLI.test_reusing_backup_folder_preserves_existing_snapshot) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.580s
+
+OK
