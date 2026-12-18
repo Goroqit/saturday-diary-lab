@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+lab-backup/
+working-diary.csv
+unavailable.csv
+recovered.csv
