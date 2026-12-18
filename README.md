@@ -1,5 +1,7 @@
 # Can we restore the Saturday diary?
 
+**Run a shop rehearsal:** [See the sample one-page outage plan](SHOP-OUTAGE-PLAN.md).
+
 It's 10:30 on a Saturday. The diary won't open and clients are already at reception. The question isn't whether someone ticked a box marked “backup”. It's whether the team can get a usable copy back.
 
 This Cyber Friendly lab uses six made-up appointments in a CSV file. No customer data, real booking platform, payment system or live outage is involved.
